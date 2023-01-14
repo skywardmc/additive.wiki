@@ -1,0 +1,1 @@
+Welcome to the Adrenaline wiki! Once I get time to start writing, this will house post-install instructions for better performance, more frequently asked questions, and a few other things. For the time being, this will be empty.

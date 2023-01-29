@@ -9,7 +9,7 @@ To use Adrenaline, you will need:
 
 Simply download and install both. This process should be relatively simple.
 
-## Install Adrenaline
+## Install the modpack
 
 There are two main ways to install Adrenaline.
 

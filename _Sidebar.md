@@ -1,0 +1,15 @@
+## Sidebar
+
+- [Home](Home)
+- [Frequently Asked Questions](Frequently-Asked-Questions)
+    - [Can this cause data corruption?](Frequently-Asked-Questions#can-this-cause-data-corruption)
+    - [How can I provide feedback?](Frequently-Asked-Questions#how-can-i-provide-feedback)
+    - [Can I make a modpack with this?](Frequently-Asked-Questions#can-i-make-a-modpack-with-this)
+- [Post install](Post-install)
+    - [Change your Minecraft settings](Post-install#change-your-minecraft-settings)
+    - [Setting your allocated memory](Post-install#setting-your-allocated-memory)
+    - [Optimized Java runtime and JVM flags (advanced)](Post-install#optimized-java-runtime-and-jvm-flags-advanced)
+- [Credits](Credits)
+    - [Endorsed/Featured](Credits#endorsedfeatured)
+    - [Cool people](Credits#cool-people)
+    - [Mod creators](Credits#mod-creators)

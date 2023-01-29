@@ -1,5 +1,4 @@
-## Pages
-
+## Navigation
 - [Home](Home)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
     - [Can this cause data corruption?](Frequently-Asked-Questions#can-this-cause-data-corruption)

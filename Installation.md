@@ -15,9 +15,9 @@ There are two main ways to install Adrenaline.
 
 ### Normal
 
-Simply click "Add instance" and then click the Modrinth tab. Search Adrenaline and choose the Minecraft version you would like.
+Simply click "Add instance" and then click the Modrinth tab. Search Adrenaline and choose the version you would like.
 
-![image](https://user-images.githubusercontent.com/42325132/215309263-1420117e-ccc4-4d1e-be8c-842b2e42d6a3.png)
+![image](https://user-images.githubusercontent.com/42325132/215309524-3e8a9f33-2f61-41a7-b70d-7dc0e773d7fa.png)
 
 After, click "OK" and you will have a fresh instance of Adrenaline.
 

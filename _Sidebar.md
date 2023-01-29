@@ -1,4 +1,4 @@
-## Sidebar
+## Pages
 
 - [Home](Home)
 - [Frequently Asked Questions](Frequently-Asked-Questions)

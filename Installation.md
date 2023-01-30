@@ -5,7 +5,7 @@ These steps are made for Prism Launcher, however it should be somewhat similar o
 ## Download and install your launcher
 To use Adrenaline, you will need:
 - A launcher that can install Modrinth packs, preferably [Prism Launcher](https://prismlauncher.org/download/)
-- A JVM distribution such as [Adoptium](https://adoptium.net/) (recommended for most people, more information on this is near the end of post install page)
+- A Java distribution such as [Adoptium](https://adoptium.net/) (recommended for most people, more information on this is near the end of post install page)
 
 Simply download and install both. This process should be relatively simple.
 

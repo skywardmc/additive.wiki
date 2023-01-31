@@ -2,4 +2,6 @@ Adrenaline is a simple **performance modpack** that tries to keep the game as fa
 
 More general information about the pack is on the [Modrinth page](https://modrinth.com/modpack/adrenaline/). I suggest reading this wiki after reading there. This wiki serves to give installation instructions, post-install instructions, and more.
 
+At the moment, this wiki is also somewhat used by [Additive](https://modrinth.com/modpack/additive) as the modpacks are very similar and I don't have time to write a separate wiki right now. Additive will get it's own wiki eventually though.
+
 Please use the sidebar to navigate.

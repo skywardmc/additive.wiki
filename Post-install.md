@@ -1,5 +1,14 @@
 This page contains a few things you can do after installing Adrenaline to get better performance, better stability, etc. Some mods are already configured well enough to get improvements, so this guide will not include information about those. Depending on your system, you may or may not see an improvement, however on low-end systems you should notice an improvement.
 
+## Adding your own mods
+
+I recommend adding a few mods for extra features, but this part is optional as some people may just want to have plain vanilla w/ optimization.
+Here are a few ones I usually add:
+- [Sodium Extra](https://modrinth.com/project/sodium-extra) for an FPS counter, greater particle control and other features
+- [Reese’s Sodium Options](https://modrinth.com/mod/reeses-sodium-options) or [Xander’s Sodium Options](https://modrinth.com/mod/xanders-sodium-options) for an improved Sodium menu
+- [Iris Shaders](https://modrinth.com/mod/iris) for OptiFine shader support
+- [Shared Resources](https://modrinth.com/mod/shared-resources) for shared game files across instances 
+
 ## Change your Minecraft settings
 
 Most people will do this already. If you haven't though, you should. This all depends on your system, so choose what works well for you.

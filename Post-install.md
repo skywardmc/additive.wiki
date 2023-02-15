@@ -7,7 +7,11 @@ Here are a few ones I usually add:
 - [Sodium Extra](https://modrinth.com/project/sodium-extra) for an FPS counter, greater particle control and other features
 - [Reese’s Sodium Options](https://modrinth.com/mod/reeses-sodium-options) or [Xander’s Sodium Options](https://modrinth.com/mod/xanders-sodium-options) for an improved Sodium menu
 - [Iris Shaders](https://modrinth.com/mod/iris) for OptiFine shader support
-- [Shared Resources](https://modrinth.com/mod/shared-resources) for shared game files across instances 
+- [Shared Resources](https://modrinth.com/mod/shared-resources) for shared game files across instances
+
+### VR Support
+
+You can get VR support in Minecraft by installing the [Vivecraft](https://modrinth.com/mod/vivecraft) mod. You will probably need SteamVR (and obviously a VR headset) for this. Not sure how it works on Oculus headsets because I don't own one, but I'm sure it works somewhat similar.
 
 ## Change your Minecraft settings
 

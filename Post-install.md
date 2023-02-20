@@ -27,6 +27,18 @@ In the quality section, set graphics quality to "fast" on low-end systems and "f
 
 Set particles to "minimal" on low-end systems, and "decreased"/"all" on other systems. For greater control over particles, install Sodium Extra.
 
+## Adjust C2ME configuration
+
+There is only one setting that you may want to change:
+
+```toml
+# (Default: 1) Configures the parallelism of global executor.
+# You can make this higher to increase chunk loading speed, however you may lose some stability in MSPT and FPS.
+globalExecutorParallelism = "1"
+```
+
+If you need to increase the speed of chunk generation/loading, you could try making this higher. You may sacrifice some TPS and FPS. This is mostly done server-side, so you won't experience much of a difference while connected to a multiplayer server.
+
 ## Setting your allocated memory
 
 Before setting your memory used by Minecraft, you should first check your system's memory. To see this on Windows, open up Task Manager, go to the performance tab, and under "memory" you should see the amount you have installed on your system.

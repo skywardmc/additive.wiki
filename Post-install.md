@@ -25,7 +25,7 @@ I recommend keeping V-Sync turned off unless you notice bad screen tearing, whic
 
 In the quality section, set graphics quality to "fast" on low-end systems and "fancy" on mid-range to high-end systems. This will affect if leaves are transparent or not, weather particles, and other things.
 
-Set particles to "minimal" on low-end systems, and "decreased"/"all" on other systems. For greater control over particles, install Sodium Extra.
+Set particles to "minimal"/"decreased" on low-end systems, and "all" on other systems. For greater control over particles, install Sodium Extra.
 
 ## Adjust C2ME configuration
 

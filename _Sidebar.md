@@ -26,6 +26,6 @@
     - [Cool people](Credits#cool-people)
     - [Mod creators](Credits#mod-creators)
 
-### External Links
+## External Links
 - [Discord Community](https://discord.gg/36Tv44cYte)
 - [Modrinth Project](https://modrinth.com/project/Adrenaline/)

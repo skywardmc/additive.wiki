@@ -33,7 +33,6 @@ There is only one setting that you may want to change:
 
 ```toml
 # (Default: 1) Configures the parallelism of global executor.
-# You can make this higher to increase chunk loading speed, however you may lose some stability in MSPT and FPS.
 globalExecutorParallelism = "1"
 ```
 

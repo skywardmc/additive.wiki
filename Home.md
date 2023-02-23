@@ -1,7 +1,5 @@
-Adrenaline is a simple **performance modpack** that tries to keep the game as fast as possible, while still looking great. It is meant to be a sort of "base layer" that you can build on top of to make your own modpacks and instances or just use by itself. It is designed to have the least mods possible, with the best performance possible. No quality-of-life mods, just optimization. [Here is a short video](https://www.youtube.com/watch?v=xiZOyZ-sblw) that shows some of the key features of Adrenaline and comparisons between Vanilla.
+Additive is a simple OptiFine alternative modpack. It has many of the features you know and love from OptiFine, like shaders, high optimization, resource pack features, zoom, capes, and more. This pack is built from my other project, [Adrenaline](https://modrinth.com/modpack/adrenaline), which is what gives it the optimizations. Here is a [video](https://www.youtube.com/watch?v=Zl7nzdbG1GI) by [BillyDaBongo](https://www.youtube.com/c/BillyDaBongo) that explains what Additive is, how to install it, and other modpacks like Simply Optimized.
 
-More general information about the pack is on the [Modrinth page](https://modrinth.com/modpack/adrenaline/). I suggest reading this wiki after reading there. This wiki serves to give installation instructions, post-install instructions, and more.
-
-At the moment, this wiki is also somewhat used by [Additive](https://modrinth.com/modpack/additive) as the modpacks are very similar and I don't have time to write a separate wiki right now. Additive will get it's own wiki eventually though.
+More general information about the pack is on the [Modrinth page](https://modrinth.com/modpack/additive/). I suggest reading this wiki after reading there. This wiki serves to give installation instructions, post-install instructions, and more.
 
 Please use the sidebar to navigate.

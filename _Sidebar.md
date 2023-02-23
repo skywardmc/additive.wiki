@@ -16,6 +16,8 @@
     - [Adjust C2ME configuration](Post-install#adjust-c2me-configuration)
     - [Setting your allocated memory](Post-install#setting-your-allocated-memory)
     - [Optimized Java runtime and JVM flags (advanced)](Post-install#optimized-java-runtime-and-jvm-flags-advanced)
+- [Supporter cape](Supporter-cape)
+    - [Instructions to apply a cape](Supporter-cape#instructions-to-apply-a-cape)
 - [Troubleshooting](Troubleshooting)
     - [Experiencing UI issues](Troubleshooting#experiencing-ui-issues)
     - [Experiencing low FPS](Troubleshooting#experiencing-low-fps)

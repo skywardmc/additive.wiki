@@ -18,6 +18,7 @@
     - [Optimized Java runtime and JVM flags (advanced)](Post-install#optimized-java-runtime-and-jvm-flags-advanced)
 - [Supporter cape](Supporter-cape)
     - [Instructions to apply a cape](Supporter-cape#instructions-to-apply-a-cape)
+    - [Additive cape preview](Supporter-cape#additive-cape-preview)
 - [Troubleshooting](Troubleshooting)
     - [Experiencing UI issues](Troubleshooting#experiencing-ui-issues)
     - [Experiencing low FPS](Troubleshooting#experiencing-low-fps)

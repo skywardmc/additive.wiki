@@ -7,3 +7,7 @@ As of Additive 1.15.0, you can get a free themed cape to support the pack. Peopl
 3. [Upload your chosen cape](https://minecraftcapes.net/upload-cape) to MinecraftCapes
 4. Open Minecraft with Additive installed
 5. View your cape in-game! Anyone with Additive, Fabulously Optimized or others using the Capes mod can see it
+
+## Additive cape preview
+
+![image](https://user-images.githubusercontent.com/42325132/220802440-f9f864d6-a946-4224-a62d-7d203920f8bf.png)

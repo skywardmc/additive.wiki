@@ -13,6 +13,7 @@ If you are experiencing too low FPS while you think you should be getting more, 
 This is likely because of this [C2ME issue](https://github.com/RelativityMC/C2ME-fabric/issues/187). I have not found a fix to this, and you may have to wait a while sometimes to save worlds. If this does happen, all I can really say is to disable C2ME (although that might be bad as well because C2ME offers some great improvements.)
 
 ## Spawn chunks not always loaded
+
 [Fastload](https://modrinth.com/mod/fastload) is included and may cause spawn chunks to not load. Disable that mod and they should work fine again. When you first load into a world, it may take a little longer than before.
 
 ## Having other issues

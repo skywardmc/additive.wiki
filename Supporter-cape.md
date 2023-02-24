@@ -10,4 +10,4 @@ As of Additive 1.15.0, you can get a free themed cape to support the pack. Peopl
 
 ## Additive cape preview
 
-![Supporter cape preview](https://user-images.githubusercontent.com/42325132/220802440-f9f864d6-a946-4224-a62d-7d203920f8bf.png)
+![Supporter cape preview](https://user-images.githubusercontent.com/42325132/221094164-36da205e-f10f-49a0-8a6d-0f44f574b0a3.png)

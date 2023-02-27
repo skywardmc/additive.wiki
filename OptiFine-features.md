@@ -8,6 +8,8 @@ List of OptiFine features that are present in this pack:
 - 🚧 Partially available
 - ✖️ Unavailable
 
-| Feature | 1.19.3 | 1.19.2 | 1.18.2 | 1.17.1 | 1.16.5 | Providing mod(s)
+| Feature       | 1.19.3 | 1.19.2 | 1.18.2 | 1.17.1 | 1.16.5 | Providing mod(s)
 |
-|–––––––––|––––––––|––––––––|––––––––|––––––––|––––––––|––––––––––––––––––|
+|––––––––––––––––|––––––––|––––––––|––––––––|––––––––|––––––––|––––––––––––––––––|
+| Dynamic Lights | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)
+|

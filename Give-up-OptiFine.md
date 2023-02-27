@@ -1,0 +1,35 @@
+OptiFine used to be the go-to solution for enhancing performance in Minecraft and offered many additional features that users loved. However, recent developments have changed the situation. OptiFine functions as a type of "all-in-one" mod, making it impossible to disable certain features that are incompatible with other mods. Additionally, its closed-source nature presents a challenge for modders who are unable to fix compatibility issues. OptiFine is not natively compatible with Fabric and requires a separate mod, OptiFabric, which is difficult to keep up to date. This has led to the creation of alternative mods that work just as well, if not better, and are easier to update. Additive usually updates much quicker than OptiFine does. While the transition may take some time to get used to, the overall experience is much improved compared to OptiFine.
+
+This pack aims to fix this by neatly organizing all these alternatives into an easy to maintain modpack, and configuring mods where needed.
+
+Have any ideas? Open up an issue with the name of the mod and what it does, and I may consider adding it.
+
+Here is the list of OptiFine features that are present in this pack. As you may note, 1.16.5 and 1.17.1 don't have as many features as the rest. This is up to the mod authors to support all the features in those versions. If I have missed any and got anything wrong here, please let me know through the issue tracker or my Discord server. Link on the sidebar.
+
+- ✔️ Available
+- 🚧 Partial/WIP
+- ✖️ Unavailable
+
+| Feature | 1.19.3 | 1.19.2 | 1.18.2 | 1.17.1 | 1.16.5 | Provider |
+|---|---|---|---|---|---|---|
+| Dynamic Lights | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
+| Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/mod/lambdabettergrass) |
+| Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) (up to 8x performance boost) |
+| Shaders | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | [Iris](https://modrinth.com/mod/iris) (not all shaders supported yet) |
+| Zoom | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |
+| Capes | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Fabric Capes](https://modrinth.com/mod/capes) |
+| Particle Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Detail Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Animation Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Miscellaneous Toggles | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Animated Textures | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Animatica](https://modrinth.com/mod/animatica) |
+| Connected Textures | ✖️ | ✔️ | ✔️ | ✖️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
+| Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
+| Custom Entity Models | 🚧 | 🚧 | 🚧 | ✖️ | ✖️ | [Custom Entity Models](https://modrinth.com/mod/cem), [doesn't support all entities atm](https://github.com/dorianpb/cem#current-state-of-this-mod) |
+| Custom Colors | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) |
+| Custom GUI | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [OptiGUI](https://modrinth.com/mod/optigui) |
+| Custom Sky | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes) and [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |
+| Emmisive Blocks | ✖️ | ✔️ | ✔️ | ✖️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
+| Emmisive Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
+| Random Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
+| Resource pack splash screen | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Puzzle](https://modrinth.com/mod/puzzle) |

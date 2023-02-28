@@ -14,7 +14,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 |---|---|---|---|---|---|---|
 | Dynamic Lights | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
 | Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/mod/lambdabettergrass) |
-| Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) (up to 8x performance boost) |
+| Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) (up to 10x performance boost, higher than OptiFine) |
 | Shaders | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | [Iris](https://modrinth.com/mod/iris) (not all shaders supported yet, however most popular ones are) |
 | Zoom | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |
 | Capes | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Fabric Capes](https://modrinth.com/mod/capes) |

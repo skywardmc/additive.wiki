@@ -10,7 +10,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 - 🚧 Partial/WIP
 - ✖️ Unavailable
 
-| Feature | 1.19.4 | 1.19.3 | 1.19.2 | 1.18.2 | 1.17.1 | 1.16.5 | Provider |
+| Feature | 1.19.4 [alpha] | 1.19.3 | 1.19.2 | 1.18.2 | 1.17.1 | 1.16.5 | Provider |
 |---|---|---|---|---|---|---|---|
 | Dynamic Lights | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
 | Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/mod/lambdabettergrass) |

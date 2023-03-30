@@ -29,7 +29,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Custom Colors | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) |
 | Custom GUI | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [OptiGUI](https://modrinth.com/mod/optigui) |
 | Custom Sky | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes) and [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |
-| Emmissive Blocks | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
-| Emmissive Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
+| Emissive Blocks | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
+| Emissive Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
 | Random Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
 | Resource pack splash screen | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Puzzle](https://modrinth.com/mod/puzzle) |

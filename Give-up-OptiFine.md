@@ -12,7 +12,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 
 | Feature | 1.19.4 | 1.19.3 | 1.19.2 | 1.18.2 | 1.17.1 | 1.16.5 | Provider |
 |---|---|---|---|---|---|---|---|
-| Dynamic Lights | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
+| Dynamic Lights | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
 | Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/mod/lambdabettergrass) |
 | Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) (up to 8x performance boost, higher than OptiFine) |
 | Shaders | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | [Iris](https://modrinth.com/mod/iris) (not all shaders supported yet, however most are) |

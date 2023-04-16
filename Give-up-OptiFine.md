@@ -15,7 +15,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Dynamic Lights | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
 | Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/mod/lambdabettergrass) |
 | Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) (up to 8x performance boost, higher than OptiFine) |
-| Shaders | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | [Iris](https://modrinth.com/mod/iris) (not all shaders supported yet, however most are) |
+| Shaders | ✔️ | 🚧 | ✔️ | ✔️ | 🚧 | 🚧 | [Iris](https://modrinth.com/mod/iris) (most shaders are supported as of 1.6) |
 | Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |
 | Capes | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Fabric Capes](https://modrinth.com/mod/capes) |
 | Particle Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
@@ -25,7 +25,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Animated Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Animatica](https://modrinth.com/mod/animatica) |
 | Connected Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
 | Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
-| Custom Entity Models | 🚧 | 🚧 | 🚧 | 🚧 | ✖️ | ✖️ | [Custom Entity Models](https://modrinth.com/mod/cem), [doesn't support all entities atm](https://github.com/dorianpb/cem#current-state-of-this-mod) and [Entity Model Features](https://modrinth.com/mod/entity-model-features) on 1.19.4 |
+| Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) on 1.19.2-4 and [Custom Entity Models](https://modrinth.com/mod/cem) before |
 | Custom Colors | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) |
 | Custom GUI | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | ✖️ | [OptiGUI](https://modrinth.com/mod/optigui) |
 | Custom Sky | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes) and [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |

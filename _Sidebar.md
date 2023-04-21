@@ -11,6 +11,7 @@
         - [Auto-Updating](Installation#auto-updating)
 - [Post install](Post-install)
     - [Adding your own mods](Post-install#adding-your-own-mods)
+        - [Recommended mods](Post-install#recommended-mods)
         - [VR support](Post-install#vr-support)
     - [Change your Minecraft settings](Post-install#change-your-minecraft-settings)
     - [Adjust C2ME configuration](Post-install#adjust-c2me-configuration)

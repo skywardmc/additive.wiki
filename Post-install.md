@@ -2,6 +2,16 @@ This page contains a few things you can do after installing Additive to get bett
 
 ## Adding your own mods
 
+### Recommended mods
+
+The mods listed here are not in the pack to keep it lightweight and simple - personally, I usually add some extra mods on top, and here are a few I recommend installing:
+
+- [No Chat Reports](https://modrinth.com/mod/no-chat-reports) to remove chat reports. Additive has a built-in configuration for this mod to try to keep it unobtrusive but the mod itself is not included in the base pack as the community may have a mixed response.
+- [No Telemetry](https://modrinth.com/mod/no-telemetry) to remove the telemetry introduced in 1.18. This is not needed if you are using NCR!
+- [Shared Resources](https://modrinth.com/mod/shared-resources) to share resources such as resource packs, shaders, etc. across instances. This is especially useful when using a third-party launcher, such as Prism.
+
+There's a ton of other mods you can choose from on [Modrinth](https://modrinth.com), that's just a few of the ones I add.
+
 ### VR support
 
 You can get VR support in Minecraft by installing the [Vivecraft](https://modrinth.com/mod/vivecraft) mod. You will probably need SteamVR (and obviously a VR headset) for this. Not sure how it works on Oculus headsets because I don't own one, but I'm sure it works somewhat similar.

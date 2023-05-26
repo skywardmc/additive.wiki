@@ -8,6 +8,7 @@
 
 *Want your modpack removed from this list? Send me a message in the Discord server, or open up on issue on this repository.*
 
+- [Multiplicative](https://modrinth.com/modpack/multiplicative) by [Menacin](https://modrinth.com/user/Menacin)
 - [BasicCraft](https://modrinth.com/modpack/basiccraft) by [MisileLab](https://modrinth.com/user/MisileLab)
 - [Gud](https://modrinth.com/modpack/gud) by [Leif](https://modrinth.com/user/Leif)
 - [LateCraft](https://modrinth.com/modpack/latecraft) by [Pi-Rover](https://modrinth.com/user/Pi-Rover)

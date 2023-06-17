@@ -25,6 +25,7 @@
 - [Give up OptiFine](Give-up-OptiFine)
 - [Credits](Credits)
     - [Endorsed/Featured](Credits#endorsedfeatured)
+    - [Forks/Modpacks](Credits#forksmodpacks)
     - [Cool people](Credits#cool-people)
     - [Mod creators](Credits#mod-creators)
 

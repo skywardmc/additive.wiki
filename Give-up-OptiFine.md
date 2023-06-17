@@ -10,21 +10,21 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 - 🚧 Partial/WIP
 - ✖️ Unavailable
 
-| Feature | 1.20 Alpha | 1.19.4 | 1.19.2 | 1.18.2 | 1.16.5 | Provider |
+| Feature | 1.20 Beta | 1.19.4 | 1.19.2 | 1.18.2 | 1.16.5 | Provider |
 |---|---|---|---|---|---|---|
 | Dynamic Lights | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
 | Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/mod/lambdabettergrass) |
 | Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) (up to 9x performance boost, higher than OptiFine) |
 | Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) (most shaders are supported as of 1.6) |
 | Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |
-| Capes | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | [Fabric Capes](https://modrinth.com/mod/capes) |
+| Capes | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Fabric Capes](https://modrinth.com/mod/capes) |
 | Particle Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
 | Detail Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
 | Animation Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
 | Miscellaneous Toggles | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
 | Animated Textures | ✖️ | ✔️ | ✔️ | ✔️ | ✖️ | [Animatica](https://modrinth.com/mod/animatica) |
 | Connected Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
-| Custom Item Textures | ✖️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
+| Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
 | Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) on 1.19.2-4 and [Custom Entity Models](https://modrinth.com/mod/cem) before |
 | Custom Colors | ✖️ | ✖️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) |
 | Custom GUI | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [OptiGUI](https://modrinth.com/mod/optigui) |
@@ -32,4 +32,4 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Emissive Blocks | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
 | Emissive Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
 | Random Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
-| Resource pack splash screen | ✖️ | ✔️ | ✔️ | ✔️ | ✖️ | [Puzzle](https://modrinth.com/mod/puzzle) |
+| Resource pack splash screen | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Puzzle](https://modrinth.com/mod/puzzle) |

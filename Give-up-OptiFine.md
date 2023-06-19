@@ -16,7 +16,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5 |
 | Dynamic Lights | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |  |
 | Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |  |
-| Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LambdaBetterGrass had become Quilt only when 1.19.4 released, so Fast Better Grass replaces it on those versions |
+| Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LambdaBetterGrass is Quilt only as of 1.19.4, so Fast Better Grass replaces it on Fabric |
 | Connected Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |  |
 | Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |  |
 | Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features), [Custom Entity Models](https://modrinth.com/mod/cem) | Entity Model Features is used on 1.19.2 and after while Custom Entity Models is used on previous versions |

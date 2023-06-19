@@ -13,7 +13,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Feature | 1.20 Beta | 1.19.4 | 1.19.2 | 1.18.2 | 1.16.5 | Provider | Notes |
 |---|---|---|---|---|---|---|---|
 | Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |  |
-| Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5, so some shaders may not work properly on 1.16.5 |
+| Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5 |
 | Dynamic Lights | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |  |
 | Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |  |
 | Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LambdaBetterGrass had become Quilt only when 1.19.4 released, so Fast Better Grass replaces it on those versions |

@@ -16,17 +16,17 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5 |
 | Dynamic Lights | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |  |
 | Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |  |
-| Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LBG is Quilt only as of 1.19.4, so FBG replaces it on Fabric |
+| Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LBG is Quilt only as of 1.19.4, FBG replaces it on Fabric |
 | Connected Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |  |
 | Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |  |
-| Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features), [Custom Entity Models](https://modrinth.com/mod/cem) | EMF is used on 1.19.2 and after, while CEM is used on previous versions |
+| Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features), [Custom Entity Models](https://modrinth.com/mod/cem) | EMF is used on 1.19.2 and after, CEM is used on previous versions |
 | Capes | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Fabric Capes](https://modrinth.com/mod/capes) |  |
 | Animated Textures | ✖️ | ✔️ | ✔️ | ✔️ | ✖️ | [Animatica](https://modrinth.com/mod/animatica) |  |
 | Particle Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
 | Detail Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
 | Animation Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
 | Miscellaneous Toggles | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
-| Custom Colors | ✖️ | ✖️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) | Colormatic became incompatible in 1.19.4 and the mod has not received updates since then |
+| Custom Colors | ✖️ | ✖️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) | Colormatic became incompatible in 1.19.4. No updates since then |
 | Custom GUI | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [OptiGUI](https://modrinth.com/mod/optigui) |  |
 | Custom Sky | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes), [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |  |
 | Emissive Blocks | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |  |

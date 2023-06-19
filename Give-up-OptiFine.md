@@ -12,14 +12,14 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 
 | Feature | 1.20 Beta | 1.19.4 | 1.19.2 | 1.18.2 | 1.16.5 | Provider | Notes |
 |---|---|---|---|---|---|---|---|
-| Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) | Additive is a fork of Adrenaline - it gets the same changes that Adrenaline gets and supports the same versions. Some mod configurations may differ |
-| Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5, so some shaders may not work properly on 1.16.5. 1.6 provided a lot more compatibility |
+| Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |  |
+| Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5, so some shaders may not work properly on 1.16.5 |
 | Dynamic Lights | ✖️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |  |
 | Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Zoomify](https://modrinth.com/mod/zoomify) |  |
-| Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LambdaBetterGrass had become Quilt only when 1.19.4 released, so Fast Better Grass replaces it on those versions. FBG does not have fancy grass |
+| Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LambdaBetterGrass had become Quilt only when 1.19.4 released, so Fast Better Grass replaces it on those versions |
 | Connected Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |  |
 | Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |  |
-| Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features), [Custom Entity Models](https://modrinth.com/mod/cem) | Entity Model Features is used on 1.19.2 and after while Custom Entity Models is used on previous versions. EMF generally provides more compatibilty and features |
+| Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features), [Custom Entity Models](https://modrinth.com/mod/cem) | Entity Model Features is used on 1.19.2 and after while Custom Entity Models is used on previous versions |
 | Capes | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Fabric Capes](https://modrinth.com/mod/capes) |  |
 | Animated Textures | ✖️ | ✔️ | ✔️ | ✔️ | ✖️ | [Animatica](https://modrinth.com/mod/animatica) |  |
 | Particle Control | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
@@ -28,7 +28,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Miscellaneous Toggles | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
 | Custom Colors | ✖️ | ✖️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) | Colormatic became incompatible in 1.19.4 and the mod has not received updates since then |
 | Custom GUI | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [OptiGUI](https://modrinth.com/mod/optigui) |  |
-| Custom Sky | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes), [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) | FabricSkyboxes Interop allows FabricSkyboxes to use OptiFine skies |
+| Custom Sky | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes), [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |  |
 | Emissive Blocks | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |  |
 | Emissive Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |  |
 | Random Entities | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |  |

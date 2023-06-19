@@ -25,7 +25,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Animated Textures | ✖️ | ✔️ | ✔️ | ✔️ | ✖️ | [Animatica](https://modrinth.com/mod/animatica) |
 | Connected Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |
 | Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
-| Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) on 1.19.2-4 and [Custom Entity Models](https://modrinth.com/mod/cem) before |
+| Custom Entity Models | ✔️ | ✔️ | ✔️ | 🚧 | ✖️ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) as of 1.19.2 and [Custom Entity Models](https://modrinth.com/mod/cem) before |
 | Custom Colors | ✖️ | ✖️ | ✔️ | ✔️ | ✖️ | [Colormatic](https://modrinth.com/mod/colormatic) |
 | Custom GUI | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [OptiGUI](https://modrinth.com/mod/optigui) |
 | Custom Sky | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes) and [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |

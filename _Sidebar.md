@@ -6,6 +6,7 @@
     - [Can I make a modpack with this?](Frequently-Asked-Questions#can-i-make-a-modpack-with-this)
 - [Installation](Installation)
 - [Post install](Post-install)
+    - [Adding C2ME](Post-install#adding-c2me)
     - [Adding your own mods](Post-install#adding-your-own-mods)
         - [Recommended mods](Post-install#recommended-mods)
         - [VR support](Post-install#vr-support)

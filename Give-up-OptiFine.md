@@ -4,13 +4,13 @@ This pack aims to fix this by neatly organizing all these alternatives into an e
 
 Have any ideas? Open up an issue with the name of the mod and what it does, and I may consider adding it.
 
-Here is the list of OptiFine features that are present in this pack. As you may note, 1.16.5 and 1.17.1 don't have as many features as the rest. This is up to the mod authors to support all the features in those versions. If I have missed any and got anything wrong here, please let me know through the issue tracker or my Discord server. Link on the sidebar.
+Here is the list of OptiFine features that are present in this pack. As you may note, 1.16.5 doesn’t have as many features as the rest. This is up to the mod authors to support all the features in those versions. If I have missed any and got anything wrong here, please let me know through the issue tracker or my Discord server. Link on the sidebar.
 
 - ✔️ Available
 - 🚧 Partial/WIP
 - ✖️ Unavailable
 
-| Feature | 1.20.1 Beta | 1.19.4 | 1.19.2 | 1.18.2 | 1.16.5 | Provider | Notes |
+| Feature | 1.20.1 | 1.19.4 | 1.19.2 | 1.18.2 | 1.16.5 | Provider | Notes |
 |---|---|---|---|---|---|---|---|
 | Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |  |
 | Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5 |

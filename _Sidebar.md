@@ -20,6 +20,7 @@
 - [Troubleshooting](Troubleshooting)
     - [Additive-specific](Troubleshooting#Additive-specific)
 - [Give up OptiFine](Give-up-OptiFine)
+- [Extra features](Extra-features)
 - [Credits](Credits)
     - [Endorsed/Featured](Credits#endorsedfeatured)
     - [Forks/Modpacks](Credits#forksmodpacks)

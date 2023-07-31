@@ -15,7 +15,7 @@ Here is the list of OptiFine features that are present in this pack. As you may 
 | Optimization | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |  |
 | Shaders | ✔️ | ✔️ | ✔️ | ✔️ | 🚧 | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5 |
 | Dynamic Lights | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |  |
-| Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer), [Zoomify](https://modrinth.com/mod/zoomify) | Ok Zoomer on Quilt versions and 1.16.5, otherwise Zoomify |
+| Zoom | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer), [Zoomify](https://modrinth.com/mod/zoomify) | Ok Zoomer on possible versions, fallback to Zoomify |
 | Better Grass | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) | LBG is Quilt only as of 1.19.4, FBG replaces it on Fabric |
 | Connected Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [Continuity](https://modrinth.com/mod/continuity) |  |
 | Custom Item Textures | ✔️ | ✔️ | ✔️ | ✔️ | ✖️ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |  |

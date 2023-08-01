@@ -6,7 +6,7 @@ I don't usually like to make benchmarks comparing different modpacks. A *lot* of
 
 However, I *can* give a general comparison between different modpacks and what features they provide. In this case, I'll compare Fabulously Optimized, as I get asked about that a lot. If you want a comparison between Adrenaline and Simply Optimized, [see this page](https://github.com/intergrav/adrenaline/wiki/Frequently-asked-questions). 
 
-Additive and Fabulously Optimized are pretty similar modpacks, however they do have a few differences.
+Additive and Fabulously Optimized are pretty similar modpacks, however they do have a few differences. This doesn't mean either modpack is bad, however I would consider these if choosing between them.
 
 - **Adrenaline (the project Additive is built from) typically adopts more optimization mods and has more config files**, resulting in being faster in some cases. This can depend on hardware configuration and should be manually tested by the user.
 - **Additive supports both Quilt and Fabric, whereas Fabulously Optimized only supports Fabric**, missing out on some mods like [LambdaBetterGrass](https://modrinth.com/project/lambdabettergrass) and [Ok Zoomer](https://modrinth.com/project/ok-zoomer), requiring to replace those mods with alternatives. Some of those alternatives have their downsides, such as [Fast Better Grass](https://modrinth.com/resourcepack/fast-better-grass) as it doesn't support Fancy grass.

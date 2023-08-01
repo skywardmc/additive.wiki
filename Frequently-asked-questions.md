@@ -13,6 +13,7 @@ Additive and Fabulously Optimized are pretty similar modpacks, however they do h
 - **Additive does not change any of Minecraft's settings, other than simulation distance, whereas Fabulously Optimized changes [quite a few](https://fabulously-optimized.gitbook.io/modpack/readme/changed-options)**.
 - **Additive has less QOL mods, notably being [No Chat Reports](https://modrinth.com/project/no-chat-reports)**. I don't exactly want to make heavy changes and I especially don't want to try blocking what Mojang wants to enforce. You can easily add NCR manually if you want it, but the mod isn't for everyone. FO also has a few other things, such as extended chat history and some bug fixes.
 - **Additive currently supports more versions, ranging from 1.16.5 to the latest version**.
+- **Additive is only on Modrinth**, whereas Fabulously Optimized is distributed on both CurseForge and Modrinth.
 
 If you like the extra mods and config changes that Fabulously Optimized has and you only use the latest versions of Minecraft, go for that! If you prefer Additive being more simple, staying more true to vanilla, having less QOL, and some more optimizations, consider trying it out. You should use the modpack that works best in your use-case. Both modpacks have their pros and cons.
 

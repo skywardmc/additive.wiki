@@ -14,7 +14,7 @@ Additive and Fabulously Optimized are pretty similar modpacks, however they do h
 - **Additive has less QOL mods, notably being [No Chat Reports](https://modrinth.com/project/no-chat-reports)**. I don't exactly want to make heavy changes and I especially don't want to try blocking what Mojang wants to enforce. You can easily add NCR manually if you want it, but the mod isn't for everyone. FO also has a few other things, such as extended chat history and some bug fixes.
 - **Additive currently supports more versions, ranging from 1.16.5 to the latest version**.
 
-If you like the extra mods and config changes that Fabulously Optimized has, only use Fabric and the latest versions of Minecraft, go for that! If you prefer Additive being more simple, staying more true to vanilla, having less QOL, and some more optimizations, consider trying it out. You should use the modpack that works best in your use-case. Both modpacks have their pros and cons.
+If you like the extra mods and config changes that Fabulously Optimized has and you only use the latest versions of Minecraft, go for that! If you prefer Additive being more simple, staying more true to vanilla, having less QOL, and some more optimizations, consider trying it out. You should use the modpack that works best in your use-case. Both modpacks have their pros and cons.
 
 ## How can I provide feedback?
 If you want to talk about the pack or have any questions, please use the [Discord server](https://discord.gg/36Tv44cYte)! However, if you are asking for a feature to be added or giving a bug report, use the [issue tracker](https://github.com/intergrav/Adrenaline/issues) instead. Thanks!

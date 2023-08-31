@@ -15,7 +15,7 @@ Additive and Fabulously Optimized are pretty similar modpacks, however they do h
 - **Additive currently supports more versions, ranging from 1.16.5 to the latest version**.
 - **Additive is only on Modrinth**, whereas Fabulously Optimized is distributed on both CurseForge and Modrinth.
 
-If you like the extra mods and config changes that Fabulously Optimized has and you only use the latest versions of Minecraft, go for that! If you prefer Additive being more simple, staying more true to vanilla, having less QOL, and some more optimizations, consider trying it out. You should use the modpack that works best in your use-case. Both modpacks have their pros and cons.
+If you like the extra mods and config changes that Fabulously Optimized has and you only use the latest versions of Minecraft, go for that! If you prefer Additive being more simple, staying more true to vanilla, having less QOL, and some more optimizations, or want both Fabric and Quilt support, consider trying it out. You should use the modpack that works best in your use-case. Both modpacks have their pros and cons.
 
 ## How can I provide feedback?
 If you want to talk about the pack or have any questions, please use the [Discord server](https://discord.gg/36Tv44cYte)! However, if you are asking for a feature to be added or giving a bug report, use the [issue tracker](https://github.com/intergrav/Adrenaline/issues) instead. Thanks!

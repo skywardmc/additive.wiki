@@ -1,4 +1,4 @@
-As of Additive 1.15.0, you can get a free themed cape to support the pack. People using the [Capes](https://modrinth.com/mod/capes) mod, for example, Fabulously Optimized users and other Additive users can see this cape. You can also use your own custom cape if you don't want to use the Additive one.
+As of Additive 1.15.0, you can get a free themed cape to support the pack. People using the [Capes](https://modrinth.com/mod/capes) mod, for example, Fabulously Optimized users and other Additive users can see this cape. You can also use your own custom cape if you don't want to use the Additive one. With the Capes mod, you can also view capes from other sources, such as OptiFine.
 
 ## Instructions to apply a cape
 

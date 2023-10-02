@@ -12,7 +12,7 @@ Download link for those who don't use third-party launchers: https://modrinth.co
 
 The mods listed here are not in the pack to keep it lightweight and simple - personally, I usually add some extra mods on top, and here are a few I recommend installing:
 
-- [No Chat Reports](https://modrinth.com/mod/no-chat-reports) to remove chat reports. Additive has a built-in configuration for this mod to try to keep it unobtrusive but the mod itself is not included in the base pack as the community may have a mixed response.
+- [No Chat Reports](https://modrinth.com/mod/no-chat-reports) to remove chat reports. Additive has a built-in configuration for this mod to try to keep it unobtrusive but the mod itself is not included in the base pack as the community may have a mixed response and it doesn’t fit Additive’s scope.
 - [No Telemetry](https://modrinth.com/mod/no-telemetry) to remove the telemetry introduced in 1.18. This is not needed if you are using No Chat Reports, as that mod has this feature built in!
 - [Shared Resources](https://modrinth.com/mod/shared-resources) to share resources such as resource packs, shaders, etc. across instances. This is especially useful when using a third-party launcher, such as Prism.
 

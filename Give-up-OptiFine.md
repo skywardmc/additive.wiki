@@ -24,7 +24,7 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 | Detail Control | ✅ | ✅ | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
 | Animation Control | ✅ | ✅ | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
 | Miscellaneous Toggles | ✅ | ✅ | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |  |
-| Custom Colors | ✅ | ⛔ | ✅ | ⛔ | ✅ | [Polytone](https://modrinth.com/mod/polytone) | Colormatic became incompatible in 1.19.4. No updates since then |
+| Custom Colors | ✅ | ⛔ | ✅ | ⛔ | ✅ | [Polytone](https://modrinth.com/mod/polytone) |  |
 | Custom GUI | ✅ | ✅ | ✅ | ✅ | ✅ | [OptiGUI](https://modrinth.com/mod/optigui) |  |
 | Custom Sky | ✅ | ✅ | ✅ | ✅ | ✅ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes), [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |  |
 | Emissive Blocks | ✅ | ✅ | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |  |

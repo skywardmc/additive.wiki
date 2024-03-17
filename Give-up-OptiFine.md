@@ -8,7 +8,7 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 - 🚧 Partial/WIP
 - ⛔ Unavailable
 
-| Feature | 1.20.4 | 1.20.1 LTS | Provider | Notes |
+| Feature | 1.20.4 Latest | 1.20.1 LTS | Provider | Notes |
 |---|---|---|---|---|
 | Optimization | ✅ | ✅ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |  |
 | Shaders | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) | Iris 1.6 is not backported to 1.16.5 |

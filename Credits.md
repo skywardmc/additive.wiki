@@ -14,10 +14,11 @@
 - [Quilt Client Enhancements](https://modrinth.com/modpack/quilt-client-enhancements) by [badooga](https://modrinth.com/user/badooga) (not a fork, but designed to be merged with Additive)
 - [Gud](https://modrinth.com/modpack/gud) by [Leif](https://modrinth.com/user/Leif)
 - [LateCraft](https://modrinth.com/modpack/latecraft) by [Pi-Rover](https://modrinth.com/user/Pi-Rover)
+- [The Fresh Experience](https://modrinth.com/modpack/the-fresh-experience) by [cohyunoh](https://modrinth.com/user/cohyunoh)
 
 ## Cool people
 
-- [HyperSoop](https://github.com/HyperSoop) created [Simply Optimized](https://modrinth.com/modpack/sop), which a few parts of this pack derive from.
+- [HyperSoop](https://github.com/HyperSoop) created [Simply Optimized](https://modrinth.com/modpack/sop), which a few parts of Adrenaline derive from, and by extension, Additive.
 - [Gaming32](https://github.com/Gaming32) created the [Additive Installer](https://github.com/Gaming32/additive-installer), a simple and easy-to-use method to install Additive or Adrenaline.
 
 ## Mod creators

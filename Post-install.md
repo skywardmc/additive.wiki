@@ -1,1 +1,1 @@
-There are extra ways to improve performance and enhance your game. For Post-install information, see [adrenaline/wiki/post-install](https://github.com/intergrav/Adrenaline/wiki/Post-install).
+There are extra ways to improve performance and enhance your game. For post install information, see [adrenaline/wiki/post-install](https://github.com/intergrav/Adrenaline/wiki/Post-install).

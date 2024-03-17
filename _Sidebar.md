@@ -13,7 +13,6 @@
     - [Instructions to apply a cape](Supporter-cape#instructions-to-apply-a-cape)
     - [Additive cape preview](Supporter-cape#additive-cape-preview)
 - [Troubleshooting](Troubleshooting)
-    - [Additive-specific](Troubleshooting#Additive-specific)
 - [Credits](Credits)
     - [Endorsed/Featured](Credits#endorsedfeatured)
     - [Forks/Modpacks](Credits#forksmodpacks)

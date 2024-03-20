@@ -16,7 +16,7 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 | Zoom | ✅ | ✅ | [Ok Zoomer (Quilt)](https://modrinth.com/mod/ok-zoomer), [Zoomify (Fabric)](https://modrinth.com/mod/zoomify) |
 | Better Grass | ✅ | ✅ | [LambdaBetterGrass (Quilt)](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass (Fabric)](https://modrinth.com/resourcepack/fast-better-grass) |
 | Connected Textures | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |
-| Custom Item Textures | ⛔ | ✅ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
+| Custom Item Textures | ✅ | ✅ | [CIT Resewn](https://modrinth.com/mod/cit-resewn), 1.20.4 has [this fork](https://modrinth.com/mod/cit) temporarily |
 | Custom Entity Models | ✅ | ✅ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) |
 | Capes | ✅ | ✅ | [Fabric Capes](https://modrinth.com/mod/capes) |
 | Animated Textures | ✅ | ✅ | [Animatica](https://modrinth.com/mod/animatica) |

@@ -12,7 +12,7 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 |---|---|---|---|---|
 | Optimization | ✅ | ✅ | ✅ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |
 | Shaders | ✅ | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) |
-| Dynamic Lights | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights), if not [RyoamicLights](https://www.modrinth.com/mod/ryoamiclights) |
+| Dynamic Lights | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights), if not then [RyoamicLights](https://www.modrinth.com/mod/ryoamiclights) |
 | Zoom | ✅ | ✅ | ✅ | [Ok Zoomer (Quilt)](https://modrinth.com/mod/ok-zoomer), [Zoomify (Fabric)](https://modrinth.com/mod/zoomify) |
 | Better Grass | ✅ | ✅ | ✅ | [LambdaBetterGrass (Quilt)](https://modrinth.com/mod/lambdabettergrass), [FabricBetterGrass (Fabric)](https://www.modrinth.com/mod/fabricbettergrass) |
 | Connected Textures | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |

@@ -8,7 +8,7 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 - 🚧 Partial/WIP
 - ⛔ Unavailable
 
-| Feature | 1.20.6 Beta | 1.20.4 Latest | 1.20.1 LTS | Provider |
+| Feature | 1.20.6 Beta | 1.20.4 | 1.20.1 LTS | Provider |
 |---|---|---|---|---|
 | Optimization | ✅ | ✅ | ✅ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |
 | Shaders | ✅ | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) |

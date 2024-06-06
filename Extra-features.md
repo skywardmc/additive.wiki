@@ -3,7 +3,7 @@ While Additive is designed as an open-source OptiFine alternative, it does have 
 - ✅ Available
 - ⛔ Unavailable
 
-| Feature | 1.20.6 Beta | 1.20.4 Latest | 1.20.1 LTS | Function | Notes |
+| Feature | 1.20.6 Beta | 1.20.4 | 1.20.1 LTS | Function | Notes |
 |---|---|---|---|---|---|
 | [World Host](https://modrinth.com/mod/world-host) | ✅ | ✅ | ✅ | Allows you to publicly share a LAN server in a free, unobtrusive, and simple way. | Relies on an external server to function. The server is [open-source](https://github.com/Gaming32/world-host-server-kotlin). |
 | [Fix Keyboard on Linux](https://modrinth.com/mod/fix-keyboard-on-linux) | ✅ | ✅ | ✅ | Fixes some annoying keyboard-related bugs on Linux. | Does not function on Windows or MacOS. |

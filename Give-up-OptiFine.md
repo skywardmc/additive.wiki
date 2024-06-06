@@ -12,9 +12,9 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 |---|---|---|---|---|
 | Optimization | ✅ | ✅ | ✅ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |
 | Shaders | ✅ | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) |
-| Dynamic Lights | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
+| Dynamic Lights | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights), if not [RyoamicLights](https://www.modrinth.com/mod/ryoamiclights) |
 | Zoom | ✅ | ✅ | ✅ | [Ok Zoomer (Quilt)](https://modrinth.com/mod/ok-zoomer), [Zoomify (Fabric)](https://modrinth.com/mod/zoomify) |
-| Better Grass | ✅ | ✅ | ✅ | [LambdaBetterGrass (Quilt)](https://modrinth.com/mod/lambdabettergrass), [Fast Better Grass (Fabric)](https://modrinth.com/resourcepack/fast-better-grass) |
+| Better Grass | ✅ | ✅ | ✅ | [LambdaBetterGrass (Quilt)](https://modrinth.com/mod/lambdabettergrass), [FabricBetterGrass (Fabric)](https://www.modrinth.com/mod/fabricbettergrass) |
 | Connected Textures | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |
 | Custom Item Textures | ⛔ | ✅ | ✅ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
 | Custom Entity Models | ✅ | ✅ | ✅ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) |

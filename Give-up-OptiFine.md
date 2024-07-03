@@ -8,11 +8,11 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 - 🚧 Partial/WIP
 - ⛔ Unavailable
 
-| Feature | 1.21 Alpha | 1.20.6 Beta | 1.20.4 | 1.20.1 LTS | Provider (&gt; means if not available then) |
+| Feature | 1.21 Beta | 1.20.6 Beta | 1.20.4 | 1.20.1 LTS | Provider (&gt; means if not available then) |
 |---|---|---|---|---|---|
 | Optimization | ✅ | ✅ | ✅ | ✅ | [Adrenaline](https://modrinth.com/modpack/adrenaline) |
 | Shaders | ✅ | ✅ | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) |
-| Dynamic Lights | ⛔ | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) &gt; [RyoamicLights](https://www.modrinth.com/mod/ryoamiclights) |
+| Dynamic Lights | ✅ | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) &gt; [RyoamicLights](https://www.modrinth.com/mod/ryoamiclights) |
 | Zoom | ✅ | ✅ | ✅ | ✅ | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer) &gt; [Zoomify](https://modrinth.com/mod/zoomify) |
 | Better Grass | ✅ | ✅ | ✅ | ✅ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) &gt; [FabricBetterGrass](https://www.modrinth.com/mod/fabricbettergrass) |
 | Connected Textures | ✅ | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |

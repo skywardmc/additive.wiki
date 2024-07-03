@@ -12,3 +12,4 @@ While Additive is designed as an open-source OptiFine alternative, it does have 
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | ✅ | ✅ | ✅ | ✅ | Allows you to run Minecraft in a borderless window that fills the screen. | You can enable it by going to the video settings and changing the "Fullscreen" option. |
 | [Language Reload](https://modrinth.com/mod/loqui) | ✅ | ✅ | ✅ | ✅ | Extra features and optimizations for languages, such as fallbacks and more. | You can access this in the language menu of Minecraft. |
 | [Resolution Control+](https://modrinth.com/mod/resolution-control-plus)[(+)](https://modrinth.com/mod/resolution-control-plus-plus) | ⛔ | ✅ | ✅ | ✅ | Lets you change the render resolution and allows you to take large screenshots. | This is accessible through the Mod Menu. |
+| [CalcMod](https://modrinth.com/mod/calcmod) | ✅ | ✅ | ✅ | ✅ | Adds a bunch of useful calculation features in chat. | This is accessible through `/calc`. |

@@ -16,7 +16,7 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 | Zoom | ✅ | ✅ | ✅ | ✅ | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer) > [Zoomify](https://modrinth.com/mod/zoomify) > [Zume](https://modrinth.com/mod/zume) |
 | Better Grass | ✅ | ✅ | ✅ | ✅ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) > [FabricBetterGrass](https://www.modrinth.com/mod/fabricbettergrass) |
 | Connected Textures | ✅ | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |
-| Custom Item Textures | ⛔ | ⛔ | ✅ | ✅ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
+| Custom Item Textures | ✅ | ⛔ | ✅ | ✅ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
 | Custom Entity Models | ✅ | ✅ | ✅ | ✅ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) |
 | Capes | ✅ | ✅ | ✅ | ✅ | [Fabric Capes](https://modrinth.com/mod/capes) |
 | Animated Textures | ✅ | ✅ | ✅ | ✅ | [Animatica](https://modrinth.com/mod/animatica) |

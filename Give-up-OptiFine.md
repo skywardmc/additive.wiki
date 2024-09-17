@@ -10,7 +10,7 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 
 | Feature | 1.21 Beta | 1.20.6 Beta | 1.20.4 | 1.20.1 LTS | Provider (&gt; means if not available then) |
 |---|---|---|---|---|---|
-| Optimization | ✅ | ✅ | ✅ | ✅ | [Adrenaline](https://github.com/skywardmc/adrenaline/wiki/Performance-features) |
+| Optimization | ✅ | ✅ | ✅ | ✅ | [Adrenaline/wiki/Performance-features](https://github.com/skywardmc/adrenaline/wiki/Performance-features) |
 | Shaders | ✅ | ✅ | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) |
 | Dynamic Lights | ✅ | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) > [RyoamicLights](https://www.modrinth.com/mod/ryoamiclights) |
 | Zoom | ✅ | ✅ | ✅ | ✅ | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer) > [Zoomify](https://modrinth.com/mod/zoomify) > [Zume](https://modrinth.com/mod/zume) |

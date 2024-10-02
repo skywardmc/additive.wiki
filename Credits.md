@@ -10,7 +10,7 @@
 
 ## Forks/Modpacks
 
-*Want your modpack removed from this list? Send me a message in the Discord server, or open up on issue on this repository.*
+*Want your modpack removed from this list? You can send me a message in the Discord server, send me an email, or open up on issue on this repository.*
 
 - [Multiplicative](https://modrinth.com/modpack/multiplicative) by [Menacin](https://modrinth.com/user/Menacin)
 - [Thread](https://modrinth.com/modpack/thread) by [sewingmachine](https://modrinth.com/user/sewingmachine)

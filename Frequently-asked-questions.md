@@ -1,5 +1,5 @@
 ## Can this cause data corruption?
-If you are using Additive 1.17.2 or higher, this is no longer a worry. C2ME is no longer shipped with the modpack since then, and so the chance of data corruption is near zero. If you are worried about data corruption and are on an older version of Additive, remove C2ME.
+I say it's very unlikely to cause corruption to world data, however, I would always recommend keeping backups regardless if you're playing with mods. If you want to be extra safe, you can remove ModernFix at a cost of performance and memory usage.
 
 ## Comparisons to other modpacks?
 I don't usually like to make benchmarks comparing different modpacks. A *lot* of factors have to be considered when doing so, and this can lead to misleading benchmarks if not done correctly. However, I *can* give a general comparison between different modpacks and what features they provide. In this case, I'll compare Fabulously Optimized, as I get asked about that a lot. If you want a comparison between Adrenaline and Simply Optimized, [see this page](https://github.com/intergrav/adrenaline/wiki/Frequently-asked-questions). 

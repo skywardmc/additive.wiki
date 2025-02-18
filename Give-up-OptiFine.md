@@ -8,26 +8,26 @@ Here is the list of OptiFine features that are present in this pack. If I have m
 - 🚧 Partial/WIP
 - ⛔ Unavailable
 
-| Feature | 1.21.4 | 1.21.3 | 1.21.1 | 1.20.1 | Provider (> means if not available then) |
-|---|---|---|---|---|---|
-| Optimization | ✅ | ✅ | ✅ | ✅ | [adrenaline/wiki/Performance-features](https://github.com/skywardmc/adrenaline/wiki/Performance-features) |
-| Shaders | ✅ | ✅ | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) |
-| Dynamic Lights | ✅ | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
-| Zoom | ✅ | ✅ | ✅ | ✅ | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer) > [Zoomify](https://modrinth.com/mod/zoomify) > [Zume](https://modrinth.com/mod/zume) |
-| Better Grass | ⛔ | ✅ | ✅ | ✅ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) > [BetterGrassify](https://www.modrinth.com/mod/bettergrassify) |
-| Connected Textures | ⛔ | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |
-| Custom Item Textures | ⛔ | ⛔ | ✅ | ✅ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
-| Custom Entity Models | ⛔ | ✅ | ✅ | ✅ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) |
-| Capes | ✅ | ✅ | ✅ | ✅ | [Fabric Capes](https://modrinth.com/mod/capes) |
-| Animated Textures | ⛔ | ⛔ | ✅ | ✅ | [Animatica](https://modrinth.com/mod/animatica) |
-| Particle Control | ✅ | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
-| Detail Control | ✅ | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
-| Animation Control | ✅ | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
-| Miscellaneous Toggles | ✅ | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
-| Custom Colors | ⛔ | ✅ | ✅ | ✅ | [Polytone](https://modrinth.com/mod/polytone) |
-| Custom GUI | ✅ | ✅ | ✅ | ✅ | [OptiGUI](https://modrinth.com/mod/optigui) |
-| Custom Sky | ⛔ | ⛔ | ✅ | ✅ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes) + [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |
-| Emissive Blocks | ✅ | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |
-| Emissive Entities | ⛔ | ✅ | ✅ | ✅ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
-| Random Entities | ⛔ | ✅ | ✅ | ✅ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
-| Resource pack splash screen | ✅ | ✅ | ✅ | ✅ | [Puzzle](https://modrinth.com/mod/puzzle) |
+| Feature | 1.21.4 | 1.21.1 | 1.20.1 | Provider (> means if not available then) |
+|---|---|---|---|---|
+| Optimization | ✅ | ✅ | ✅ | [adrenaline/wiki/Performance-features](https://github.com/skywardmc/adrenaline/wiki/Performance-features) |
+| Shaders | ✅ | ✅ | ✅ | [Iris](https://modrinth.com/mod/iris) |
+| Dynamic Lights | ✅ | ✅ | ✅ | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) |
+| Zoom | ✅ | ✅ | ✅ | [Ok Zoomer](https://modrinth.com/mod/ok-zoomer) > [Zoomify](https://modrinth.com/mod/zoomify) > [Zume](https://modrinth.com/mod/zume) |
+| Better Grass | ✅ | ✅ | ✅ | [LambdaBetterGrass](https://modrinth.com/mod/lambdabettergrass) > [BetterGrassify](https://www.modrinth.com/mod/bettergrassify) |
+| Connected Textures | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |
+| Custom Item Textures | ⛔ | ✅ | ✅ | [CIT Resewn](https://modrinth.com/mod/cit-resewn) |
+| Custom Entity Models | ✅ | ✅ | ✅ | [Entity Model Features](https://modrinth.com/mod/entity-model-features) |
+| Capes | ✅ | ✅ | ✅ | [Fabric Capes](https://modrinth.com/mod/capes) |
+| Animated Textures | ⛔ | ✅ | ✅ | [Animatica](https://modrinth.com/mod/animatica) |
+| Particle Control | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Detail Control | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Animation Control | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Miscellaneous Toggles | ✅ | ✅ | ✅ | [Sodium Extra](https://modrinth.com/mod/sodium-extra) |
+| Custom Colors | ✅ | ✅ | ✅ | [Polytone](https://modrinth.com/mod/polytone) |
+| Custom GUI | ✅ | ✅ | ✅ | [OptiGUI](https://modrinth.com/mod/optigui) |
+| Custom Sky | ⛔ | ✅ | ✅ | [FabricSkyboxes](https://modrinth.com/mod/fabricskyboxes) + [FabricSkyboxes Interop](https://modrinth.com/mod/fabricskyboxes-interop) |
+| Emissive Blocks | ✅ | ✅ | ✅ | [Continuity](https://modrinth.com/mod/continuity) |
+| Emissive Entities | ✅ | ✅ | ✅ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
+| Random Entities | ✅ | ✅ | ✅ | [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) |
+| Resource pack splash screen | ✅ | ✅ | ✅ | [Puzzle](https://modrinth.com/mod/puzzle) |

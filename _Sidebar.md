@@ -1,10 +1,10 @@
 ## Navigation
 - [Home](Home)
+- [Installation](Installation)
+- [Post install](Post-install)
 - [Frequently asked questions](Frequently-asked-questions)
 - [Give up OptiFine](Give-up-OptiFine)
 - [Extra features](Extra-features)
-- [Installation](Installation)
-- [Post install](Post-install)
 - [Supporter cape](Supporter-cape)
 - [Troubleshooting](Troubleshooting)
 - [Credits](Credits)

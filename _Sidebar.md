@@ -2,11 +2,11 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Post install](Post-install)
+- [Troubleshooting](Troubleshooting)
 - [Frequently asked questions](Frequently-asked-questions)
 - [Give up OptiFine](Give-up-OptiFine)
 - [Extra features](Extra-features)
 - [Supporter cape](Supporter-cape)
-- [Troubleshooting](Troubleshooting)
 - [Credits](Credits)
 
 ## External Links

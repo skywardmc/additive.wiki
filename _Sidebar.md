@@ -1,22 +1,13 @@
 ## Navigation
 - [Home](Home)
 - [Frequently asked questions](Frequently-asked-questions)
-    - [Can this cause data corruption?](Frequently-Asked-Questions#can-this-cause-data-corruption)
-    - [How can I provide feedback?](Frequently-Asked-Questions#how-can-i-provide-feedback)
-    - [Can I make a modpack with this?](Frequently-Asked-Questions#can-i-make-a-modpack-with-this)
 - [Give up OptiFine](Give-up-OptiFine)
 - [Extra features](Extra-features)
 - [Installation](Installation)
 - [Post install](Post-install)
 - [Supporter cape](Supporter-cape)
-    - [Instructions to apply a cape](Supporter-cape#instructions-to-apply-a-cape)
-    - [Additive cape preview](Supporter-cape#additive-cape-preview)
 - [Troubleshooting](Troubleshooting)
 - [Credits](Credits)
-    - [Endorsed/Featured](Credits#endorsedfeatured)
-    - [Forks/Modpacks](Credits#forksmodpacks)
-    - [Cool people](Credits#cool-people)
-    - [Mod creators](Credits#mod-creators)
 
 ## External Links
 - [Discord Community](https://discord.gg/36Tv44cYte)

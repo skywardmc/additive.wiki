@@ -6,6 +6,7 @@
 - [Frequently asked questions](Frequently-asked-questions)
 - [Give up OptiFine](Give-up-OptiFine)
 - [Extra features](Extra-features)
+- [Config changes](Config-changes)
 - [Supporter cape](Supporter-cape)
 - [Credits](Credits)
 

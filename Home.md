@@ -1,25 +1,3 @@
-Additive is a simple, modern, open-source alternative to OptiFine for the most recent versions of Minecraft. It has basically every feature from OptiFine, including:
+Please find our migrated wiki on the [SkywardMC website](https://skywardmc.org/additive). This GitHub wiki will be maintained for a while, but we may move away from GitHub in the future.
 
-- Major FPS and logic performance improvements
-- Built-in shader pack support
-- Extra resource pack features, e.g. CIT
-- Camera zoom to see further
-- Dynamic lighting with items
-- Better grass and snow
-- OptiFine donator capes (and [free capes](https://github.com/skywardmc/additive/wiki/Supporter-cape))
-- Other features [listed here](https://github.com/skywardmc/additive/wiki/Give-up-OptiFine)
-
-There are also these extra features included:
-
-- Free, simple world hosting
-  - Simply click "Open Externally" in the menu of your world and you'll get a shareable IP
-- Modularity
-  - Lets you disable features that are incompatible with other mods or features you dislike
-- Fast updates
-- Other features [listed here](https://github.com/skywardmc/additive/wiki/Extra-features)
-
-For more information, read through Additive's [Modrinth](https://modrinth.com/project/Additive) page. Once you're ready, feel free to navigate through the rest of this wiki for extra information.
-
-## Installation
-
-If you want to install Additive, see the [Additive/Installation](https://skywardmc.org/additive/installation) page.
+If you're sharing these wiki pages with others, please be sure to share `skywardmc.org` instead of this GitHub wiki.

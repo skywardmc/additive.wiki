@@ -1,7 +1,25 @@
-Additive is a simple OptiFine alternative modpack. It has many of the features you know and love from OptiFine, like shaders, high optimization, resource pack features, zoom, capes, and more. This pack is built from my other project, [Adrenaline](https://modrinth.com/modpack/adrenaline), for great performance. Here is a [video](https://www.youtube.com/watch?v=Zl7nzdbG1GI) by [BillyDaBongo](https://www.youtube.com/c/BillyDaBongo) that explains what Additive is, how to install it, and other modpacks like Simply Optimized.
+Additive is a simple, modern, open-source alternative to OptiFine for the most recent versions of Minecraft. It has basically every feature from OptiFine, including:
 
-Want to get a free cape? See the [supporter cape](Supporter-cape) section for more information.
+- Major FPS and logic performance improvements
+- Built-in shader pack support
+- Extra resource pack features, e.g. CIT
+- Camera zoom to see further
+- Dynamic lighting with items
+- Better grass and snow
+- OptiFine donator capes (and [free capes](https://github.com/skywardmc/additive/wiki/Supporter-cape))
+- Other features [listed here](https://github.com/skywardmc/additive/wiki/Give-up-OptiFine)
 
-More general information about the pack is on the [Modrinth page](https://modrinth.com/modpack/additive/). I suggest reading this wiki after reading there. This wiki serves to give installation instructions, post-install instructions, and more.
+There are also these extra features included:
 
-Please use the sidebar to navigate.
+- Free, simple world hosting
+  - Simply click "Open Externally" in the menu of your world and you'll get a shareable IP
+- Modularity
+  - Lets you disable features that are incompatible with other mods or features you dislike
+- Fast updates
+- Other features [listed here](https://github.com/skywardmc/additive/wiki/Extra-features)
+
+For more information, read through Additive's [Modrinth](https://modrinth.com/project/Additive) page. Once you're ready, feel free to navigate through the rest of this wiki for extra information.
+
+## Installation
+
+If you want to install Additive, see the [Additive/Installation](https://skywardmc.org/additive/installation) page.
